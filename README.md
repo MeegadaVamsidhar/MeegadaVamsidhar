@@ -39,8 +39,12 @@ I'm a Computer Science and Engineering student at **NIT Durgapur**, interested i
 ## 🚀 Featured Projects
 
 <p align="center">
-  <img src="./assets/project-cards/docsai.svg" width="49%" alt="DocsAI — AI document intelligence, multi-agent processing and invoice analysis">
-  <img src="./assets/project-cards/sap-rap.svg" width="49%" alt="SAP RAP — Enterprise employee management using CDS and OData">
+  <a href="https://github.com/MeegadaVamsidhar/MCP-SERVERS">
+    <img src="./assets/project-cards/mcp-servers.svg" width="49%" alt="MCP Servers — Connect AI assistants to external services and developer workflows">
+  </a>
+  <a href="https://github.com/MeegadaVamsidhar/File_Sharing_System_OS">
+    <img src="./assets/project-cards/file-sharing.svg" width="49%" alt="File Sharing System — Secure client-server transfers with authentication and resumable downloads">
+  </a>
 </p>
 <p align="center">
   <a href="https://github.com/MeegadaVamsidhar/AI-Sales-Call-Assistant-For-Conversation">
