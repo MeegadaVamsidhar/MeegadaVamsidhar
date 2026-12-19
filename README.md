@@ -1,5 +1,3 @@
-
-
 \<!-- Profile README for github.com/MeegadaVamsidhar -->
 
 \<div align="center">
@@ -65,7 +63,7 @@ Worked on SAP enterprise application development, gaining practical experience w
 \<tr>
 \<td width="50%" valign="top">
 
-### 🤖 DocsAI
+\<h3>🤖 DocsAI\</h3>
 
 AI-powered document processing platform using intelligent agents.
 
@@ -75,14 +73,15 @@ AI-powered document processing platform using intelligent agents.
 - Tax calculations
 - Conversational document querying
 
-**Tech:** Python, CrewAI, AI Agents, LLMs
+\<strong>Tech:\</strong> Python, CrewAI, AI Agents, LLMs
+
+\<br/>
 
 \<a href="[https://github.com/MeegadaVamsidhar/DocsAI](https://github.com/MeegadaVamsidhar/DocsAI)">View Repository →\</a>
 
-\</td>
-\<td width="50%" valign="top">
+\</td> \<td width="50%" valign="top">
 
-### 🛒 E-Commerce Platform
+\<h3>🛒 E-Commerce Platform\</h3>
 
 Full-stack e-commerce application with cloud media integration.
 
@@ -92,14 +91,38 @@ Full-stack e-commerce application with cloud media integration.
 - Product and shopping workflows
 - Seeded product data
 
-**Tech:** MongoDB, Express, React, Node.js, Cloudinary
+\<strong>Tech:\</strong> MongoDB, Express, React, Node.js, Cloudinary
+
+\<br/>
 
 \<a href="[https://github.com/MeegadaVamsidhar/E-Commerce__Using-Cloudinary](https://github.com/MeegadaVamsidhar/E-Commerce__Using-Cloudinary)">View Repository →\</a>
 
 \</td>
+\</tr>
+
+\<tr>
 \<td width="50%" valign="top">
 
-### 📞 AI Sales Call Assistant
+\<h3>🏢 SAP RAP Employee Management\</h3>
+
+Enterprise employee management application developed using SAP RAP.
+
+- CDS Root View Entities
+- Behavior Definitions and Implementations
+- Validations and Authorizations
+- OData V4 Service Binding
+- SAP Fiori Elements integration
+
+\<strong>Tech:\</strong> ABAP, RAP, CDS, OData, SAP BTP
+
+\<br/>
+
+\<a href="[https://github.com/MeegadaVamsidhar](https://github.com/MeegadaVamsidhar)">Explore GitHub →\</a>
+
+\</td>
+\<td width="50%" valign="top">
+
+\<h3>📞 AI Sales Call Assistant\</h3>
 
 AI-powered assistant designed to support sales call workflows.
 
@@ -107,7 +130,9 @@ AI-powered assistant designed to support sales call workflows.
 - AI-assisted sales workflows
 - Structured data processing
 
-**Tech:** AI, Backend Development, Databases
+\<strong>Tech:\</strong> AI, Backend Development, Databases
+
+\<br/>
 
 \<a href="[https://github.com/MeegadaVamsidhar](https://github.com/MeegadaVamsidhar)">Explore GitHub →\</a>
 
