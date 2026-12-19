@@ -38,30 +38,18 @@ I'm a Computer Science and Engineering student at **NIT Durgapur**, interested i
 
 ## 🚀 Featured Projects
 
-<table width="100%" cellpadding="12" cellspacing="8">
-  <tr>
-    <td width="50%" valign="top" bgcolor="#1b2942" style="border-radius:16px; padding:14px;">
-      <h3>🤖 <font color="#c4b5fd">DocsAI</font></h3>
-      <p>AI document intelligence, multi-agent processing and invoice analysis.</p>
-    </td>
-    <td width="50%" valign="top" bgcolor="#1b2942" style="border-radius:16px; padding:14px;">
-      <h3>🏢 <font color="#93c5fd">SAP RAP</font></h3>
-      <p>Enterprise employee management using CDS and OData.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" bgcolor="#1b2942" style="border-radius:16px; padding:14px;">
-      <h3>🎙️ <font color="#f9a8d4">AI Sales</font></h3>
-      <p>AI-powered sales conversation analysis.</p>
-      <p><a href="https://github.com/MeegadaVamsidhar/AI-Sales-Call-Assistant-For-Conversation">View repository ↗</a></p>
-    </td>
-    <td width="50%" valign="top" bgcolor="#1b2942" style="border-radius:16px; padding:14px;">
-      <h3>🛒 <font color="#86efac">E-Commerce</font></h3>
-      <p>MERN, Clerk authentication and Cloudinary integration.</p>
-      <p><a href="https://github.com/MeegadaVamsidhar/E-Commerce__Using-Cloudinary">View repository ↗</a></p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/project-cards/docsai.svg" width="49%" alt="DocsAI — AI document intelligence, multi-agent processing and invoice analysis">
+  <img src="./assets/project-cards/sap-rap.svg" width="49%" alt="SAP RAP — Enterprise employee management using CDS and OData">
+</p>
+<p align="center">
+  <a href="https://github.com/MeegadaVamsidhar/AI-Sales-Call-Assistant-For-Conversation">
+    <img src="./assets/project-cards/ai-sales.svg" width="49%" alt="AI Sales — AI-powered sales conversation analysis">
+  </a>
+  <a href="https://github.com/MeegadaVamsidhar/E-Commerce__Using-Cloudinary">
+    <img src="./assets/project-cards/ecommerce.svg" width="49%" alt="E-Commerce — MERN, Clerk authentication and Cloudinary integration">
+  </a>
+</p>
 
 ## 🧰 Tech Arsenal
 
