@@ -36,72 +36,32 @@ I'm a Computer Science and Engineering student at **NIT Durgapur**, interested i
 - ABAP Managed Database Procedures (AMDP)
 - SAP HANA, SQLScript, Data Dictionary, and debugging
 
-## 🚀 Selected Projects
+## 🚀 Featured Projects
 
-These are the same projects and order featured in the **Selected Work** section of my portfolio.
-
-<table>
+<table width="100%" cellpadding="12" cellspacing="8">
   <tr>
-    <td width="50%" valign="top">
-      <h3>01 · DocsAI</h3>
-      <p><strong>AI / Agents · Featured</strong></p>
-      <p>Scalable document processing for pharmaceutical workflows, using multi-format support, LLMs, semantic search, and automated summarization.</p>
-      <p><code>CrewAI</code> <code>RAG</code> <code>LLMs</code></p>
-      <p><a href="https://github.com/MeegadaVamsidhar/DocsAI">View repository ↗</a></p>
+    <td width="50%" valign="top" bgcolor="#1b2942" style="border-radius:16px; padding:14px;">
+      <h3>🤖 <font color="#c4b5fd">DocsAI</font></h3>
+      <p>AI document intelligence, multi-agent processing and invoice analysis.</p>
     </td>
-    <td width="50%" valign="top">
-      <h3>02 · Auction Application</h3>
-      <p><strong>Real-time Platform · Live Demo</strong></p>
-      <p>A real-time online auction platform focused on fast interactions and a clear bidding experience.</p>
-      <p><code>Full Stack</code> <code>Real-time</code> <code>Vercel</code></p>
-      <p><a href="https://github.com/MeegadaVamsidhar/Auction_application">GitHub ↗</a> · <a href="https://auction-application-eight.vercel.app">Live demo ↗</a></p>
+    <td width="50%" valign="top" bgcolor="#1b2942" style="border-radius:16px; padding:14px;">
+      <h3>🏢 <font color="#93c5fd">SAP RAP</font></h3>
+      <p>Enterprise employee management using CDS and OData.</p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>03 · Stock Broker App</h3>
-      <p><strong>FinTech / Full Stack</strong></p>
-      <p>A streamlined trading platform concept that turns complex market data into clear, actionable insights.</p>
-      <p><code>FinTech</code> <code>Trading</code></p>
-      <p><a href="https://github.com/MeegadaVamsidhar/Stock_Matters--A_Zerodha_Clone">View repository ↗</a></p>
+    <td width="50%" valign="top" bgcolor="#1b2942" style="border-radius:16px; padding:14px;">
+      <h3>🎙️ <font color="#f9a8d4">AI Sales</font></h3>
+      <p>AI-powered sales conversation analysis.</p>
+      <p><a href="https://github.com/MeegadaVamsidhar/AI-Sales-Call-Assistant-For-Conversation">View repository ↗</a></p>
     </td>
-    <td width="50%" valign="top">
-      <h3>04 · Real-Time Chat App</h3>
-      <p><strong>WebSockets</strong></p>
-      <p>A full-stack chat application exploring reliable, instant communication without page reloads.</p>
-      <p><code>MERN</code> <code>Socket.io</code> <code>React</code></p>
-      <p><a href="https://github.com/MeegadaVamsidhar/Real-Time-Chat-Application">View repository ↗</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>05 · File Sharing System</h3>
-      <p><strong>Systems / C</strong></p>
-      <p>A multi-threaded server in C for concurrent file uploads and downloads over a network.</p>
-      <p><code>C</code> <code>Networking</code> <code>Threads</code></p>
-      <p><a href="https://github.com/MeegadaVamsidhar/File_Sharing_System_OS">View repository ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>06 · Spotify Clone</h3>
-      <p><strong>Frontend</strong></p>
-      <p>A responsive recreation of a polished music-player interface focused on layout, details, and CSS.</p>
-      <p><code>HTML5</code> <code>CSS3</code> <code>Frontend</code></p>
-      <p><a href="https://github.com/MeegadaVamsidhar/Music_Mine-A_Spotify_Clone">View repository ↗</a></p>
+    <td width="50%" valign="top" bgcolor="#1b2942" style="border-radius:16px; padding:14px;">
+      <h3>🛒 <font color="#86efac">E-Commerce</font></h3>
+      <p>MERN, Clerk authentication and Cloudinary integration.</p>
+      <p><a href="https://github.com/MeegadaVamsidhar/E-Commerce__Using-Cloudinary">View repository ↗</a></p>
     </td>
   </tr>
 </table>
-
-## 🔎 More Projects
-
-| Project | Description | Technologies | Repository |
-|---|---|---|---|
-| **E-commerce with Cloudinary** | Shopping experience with optimized media uploads, storage, and image rendering through Cloudinary. | Cloudinary, Full Stack | [View ↗](https://github.com/MeegadaVamsidhar/E-Commerce__Using-Cloudinary) |
-| **IT Lab** | A structured collection of six JavaScript lab modules covering core implementation patterns. | JavaScript, Web Development | [View ↗](https://github.com/MeegadaVamsidhar/IT-Lab) |
-| **MCP Servers** | Model Context Protocol server implementations and developer tooling, including SAP BTP integration. | Python, MCP, SAP BTP | [View ↗](https://github.com/MeegadaVamsidhar/MCP-SERVERS) |
-| **AI Sales Call Assistant** | A conversational assistant focused on extracting value from sales-call interactions. | AI, Voice, Conversation | [View ↗](https://github.com/MeegadaVamsidhar/AI-Sales-Call-Assistant-For-Conversation) |
-| **Manim Projects** | Visual and mathematical animation experiments exploring computational storytelling. | Python, Manim | [View ↗](https://github.com/MeegadaVamsidhar/ManimProjects) |
-| **DSA Practice** | Algorithms and data-structure practice covering competitive problem-solving fundamentals. | C++, Algorithms | [View ↗](https://github.com/MeegadaVamsidhar/DSA-Practice) |
-| **Vamsidhar Portfolio** | My personal portfolio showcasing projects, skills, achievements, and professional journey. | HTML5, Tailwind CSS, JavaScript | [View ↗](https://github.com/MeegadaVamsidhar/Vamsidhar_Portfolio) |
 
 ## 🧰 Tech Arsenal
 
