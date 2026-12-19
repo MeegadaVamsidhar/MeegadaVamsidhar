@@ -36,46 +36,72 @@ I'm a Computer Science and Engineering student at **NIT Durgapur**, interested i
 - ABAP Managed Database Procedures (AMDP)
 - SAP HANA, SQLScript, Data Dictionary, and debugging
 
-## 🚀 Featured Projects
+## 🚀 Selected Projects
 
-### 🔌 [MCP Servers](https://github.com/MeegadaVamsidhar/MCP-SERVERS)
+These are the same projects and order featured in the **Selected Work** section of my portfolio.
 
-A collection of Model Context Protocol servers that connect AI assistants with external services and developer workflows. Includes an SAP BTP integration for authenticated requests, ABAP repository search, source reading, and guarded source updates.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 · DocsAI</h3>
+      <p><strong>AI / Agents · Featured</strong></p>
+      <p>Scalable document processing for pharmaceutical workflows, using multi-format support, LLMs, semantic search, and automated summarization.</p>
+      <p><code>CrewAI</code> <code>RAG</code> <code>LLMs</code></p>
+      <p><a href="https://github.com/MeegadaVamsidhar/DocsAI">View repository ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 · Auction Application</h3>
+      <p><strong>Real-time Platform · Live Demo</strong></p>
+      <p>A real-time online auction platform focused on fast interactions and a clear bidding experience.</p>
+      <p><code>Full Stack</code> <code>Real-time</code> <code>Vercel</code></p>
+      <p><a href="https://github.com/MeegadaVamsidhar/Auction_application">GitHub ↗</a> · <a href="https://auction-application-eight.vercel.app">Live demo ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 · Stock Broker App</h3>
+      <p><strong>FinTech / Full Stack</strong></p>
+      <p>A streamlined trading platform concept that turns complex market data into clear, actionable insights.</p>
+      <p><code>FinTech</code> <code>Trading</code></p>
+      <p><a href="https://github.com/MeegadaVamsidhar/Stock_Matters--A_Zerodha_Clone">View repository ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 · Real-Time Chat App</h3>
+      <p><strong>WebSockets</strong></p>
+      <p>A full-stack chat application exploring reliable, instant communication without page reloads.</p>
+      <p><code>MERN</code> <code>Socket.io</code> <code>React</code></p>
+      <p><a href="https://github.com/MeegadaVamsidhar/Real-Time-Chat-Application">View repository ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>05 · File Sharing System</h3>
+      <p><strong>Systems / C</strong></p>
+      <p>A multi-threaded server in C for concurrent file uploads and downloads over a network.</p>
+      <p><code>C</code> <code>Networking</code> <code>Threads</code></p>
+      <p><a href="https://github.com/MeegadaVamsidhar/File_Sharing_System_OS">View repository ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>06 · Spotify Clone</h3>
+      <p><strong>Frontend</strong></p>
+      <p>A responsive recreation of a polished music-player interface focused on layout, details, and CSS.</p>
+      <p><code>HTML5</code> <code>CSS3</code> <code>Frontend</code></p>
+      <p><a href="https://github.com/MeegadaVamsidhar/Music_Mine-A_Spotify_Clone">View repository ↗</a></p>
+    </td>
+  </tr>
+</table>
 
-**Tech:** Python, Model Context Protocol (MCP), SAP BTP, SAP ADT
+## 🔎 More Projects
 
-### 📁 [File Transfer Application](https://github.com/MeegadaVamsidhar/File_Sharing_System_OS)
-
-A secure client-server file transfer system with authentication, resumable downloads, and access control.
-
-- Public and private file visibility
-- Access-code protection for private files
-- Concurrent client support and transfer progress
-- SQLite-backed user and transaction records
-
-**Tech:** C, Linux, TCP/IP sockets, SQLite, OpenSSL, pthreads
-
-### 🤖 [AI Sales Call Assistant](https://github.com/MeegadaVamsidhar/AI-Sales-Call-Assistant-For-Conversation)
-
-A full-stack, voice-enabled sales assistant for book consultations, combining real-time voice interactions with order processing and post-call insights.
-
-- LiveKit-powered voice agent with Deepgram speech services
-- FastAPI backend with MongoDB integration
-- Next.js frontend and admin dashboard
-- Call summaries, transcripts, sentiment analysis, and recommendations
-
-**Tech:** Next.js, React, TypeScript, FastAPI, Python, MongoDB, LiveKit, Deepgram, Google Gemini
-
-### 🛒 [ShopNova — E-Commerce Platform](https://github.com/MeegadaVamsidhar/E-Commerce__Using-Cloudinary)
-
-A MERN-based e-commerce platform with product management, cloud media handling, payments, and role-based administration.
-
-- MongoDB-backed product, user, cart, and wishlist data
-- Cloudinary product image uploads, optimization, and delivery
-- Razorpay checkout integration
-- Owner, sales-admin, seller, and customer workflows
-
-**Tech:** React, Redux Toolkit, Tailwind CSS, Node.js, Express, MongoDB, Cloudinary, Razorpay
+| Project | Description | Technologies | Repository |
+|---|---|---|---|
+| **E-commerce with Cloudinary** | Shopping experience with optimized media uploads, storage, and image rendering through Cloudinary. | Cloudinary, Full Stack | [View ↗](https://github.com/MeegadaVamsidhar/E-Commerce__Using-Cloudinary) |
+| **IT Lab** | A structured collection of six JavaScript lab modules covering core implementation patterns. | JavaScript, Web Development | [View ↗](https://github.com/MeegadaVamsidhar/IT-Lab) |
+| **MCP Servers** | Model Context Protocol server implementations and developer tooling, including SAP BTP integration. | Python, MCP, SAP BTP | [View ↗](https://github.com/MeegadaVamsidhar/MCP-SERVERS) |
+| **AI Sales Call Assistant** | A conversational assistant focused on extracting value from sales-call interactions. | AI, Voice, Conversation | [View ↗](https://github.com/MeegadaVamsidhar/AI-Sales-Call-Assistant-For-Conversation) |
+| **Manim Projects** | Visual and mathematical animation experiments exploring computational storytelling. | Python, Manim | [View ↗](https://github.com/MeegadaVamsidhar/ManimProjects) |
+| **DSA Practice** | Algorithms and data-structure practice covering competitive problem-solving fundamentals. | C++, Algorithms | [View ↗](https://github.com/MeegadaVamsidhar/DSA-Practice) |
+| **Vamsidhar Portfolio** | My personal portfolio showcasing projects, skills, achievements, and professional journey. | HTML5, Tailwind CSS, JavaScript | [View ↗](https://github.com/MeegadaVamsidhar/Vamsidhar_Portfolio) |
 
 ## 🧰 Tech Arsenal
 
